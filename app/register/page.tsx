@@ -4,7 +4,8 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { authClient } from "@/lib/auth-client";
-
+import Input from "@/components/layout/Input";
+import Btn from "@/components/layout/Btn";
 export default function RegisterPage() {
   const router = useRouter();
   const [error, setError] = useState("");
@@ -22,18 +23,27 @@ export default function RegisterPage() {
   }
 
   return (
-    <main className="mx-auto mt-40 max-w-sm p-4">
-      <h1 className="mb-4 text-2xl font-bold">Inscription</h1>
-      <form onSubmit={onSubmit} className="flex flex-col gap-3">
-        <input name="name" placeholder="Nom" required className="rounded border p-2" />
-        <input name="email" type="email" placeholder="Email" required className="rounded border p-2" />
-        <input name="password" type="password" placeholder="Mot de passe (8 car. min)" minLength={8} required className="rounded border p-2" />
-        {error && <p className="text-red-600">{error}</p>}
-        <button type="submit" className="rounded bg-black p-2 text-white">Créer mon compte</button>
-      </form>
-      <p className="mt-4">
-        Déjà un compte ? <Link href="/login" className="underline">Se connecter</Link>
-      </p>
-    </main>
+
+    <div className="grid md:grid-cols-2 h-screen">
+
+      <div className="h-screen w-full bg-primary hidden md:block">
+      </div>
+
+       <div className="h-full flex items-center justify-center">
+        <div className="w-sm">
+          <h1 className="mb-4 text-2xl">Inscription</h1>
+          <form onSubmit={onSubmit} className="flex flex-col gap-3">
+            <Input name="name" placeholder="Nom" required />
+            <Input name="email" type="email" placeholder="Email" required />
+            <Input name="password" type="password" placeholder="Mot de passe (8 car. min)" minLength={8} required />
+            {error && <p className="text-red-600">{error}</p>}
+            <Btn type="submit" className="rounded bg-primary p-2 text-white">Créer mon compte</Btn>
+          </form>
+          <p className="mt-4">
+            Déjà un compte ? <Link href="/login" className="underline">Se connecter</Link>
+          </p>
+        </div>
+      </div>
+    </div>
   );
 }
