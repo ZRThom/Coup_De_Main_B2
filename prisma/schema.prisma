@@ -8,16 +8,17 @@ datasource db {
 }
 
 model User {
-  id            String    @id
-  name          String
-  email         String    @unique
-  emailVerified Boolean   @default(false)
-  image         String?
-  createdAt     DateTime  @default(now())
-  updatedAt     DateTime  @updatedAt
-  sessions      Session[]
-  accounts      Account[]
-  missions      Mission[]
+  id                   String                @id
+  name                 String
+  email                String                @unique
+  emailVerified        Boolean               @default(false)
+  image                String?
+  createdAt            DateTime              @default(now())
+  updatedAt            DateTime              @updatedAt
+  sessions             Session[]
+  accounts             Account[]
+  missions             Mission[]
+  missionRegistrations MissionRegistration[]
 
   @@map("user")
 }
@@ -67,19 +68,33 @@ model Verification {
 }
 
 model Mission {
-  id          String   @id @default(cuid())
-  title       String
-  location    String
-  description String?
-  startAt     DateTime
-  endAt       DateTime
-  maxMembers  Int
-  status      String   @default("draft")
-  createdAt   DateTime @default(now())
-  updatedAt   DateTime @updatedAt
-  userId      String
-  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  id            String                @id @default(cuid())
+  title         String
+  location      String
+  description   String?
+  startAt       DateTime
+  endAt         DateTime
+  maxMembers    Int
+  status        String                @default("draft")
+  createdAt     DateTime              @default(now())
+  updatedAt     DateTime              @updatedAt
+  userId        String
+  user          User                  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  registrations MissionRegistration[]
 
   @@index([userId, createdAt])
   @@map("mission")
+}
+
+model MissionRegistration {
+  id        String   @id @default(cuid())
+  missionId String
+  userId    String
+  createdAt DateTime @default(now())
+  mission   Mission  @relation(fields: [missionId], references: [id], onDelete: Cascade)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([missionId, userId])
+  @@index([userId])
+  @@map("mission_registration")
 }
