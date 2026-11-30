@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8a40c732-4bfb-4b92-a005-1b667f88658b" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/app/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/app/globals.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/main/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/main/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/prisma/schema.prisma" beforeDir="false" afterPath="$PROJECT_DIR$/prisma/schema.prisma" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0001928065945398" />
+      <entry key="MS500" value="1.2628043533796611" />
+      <entry key="S2" value="2.1877919975638527" />
+      <entry key="S5" value="2.623657128121411" />
+      <entry key="S10" value="2.941391654887383" />
+      <entry key="S30" value="7.410876003477331" />
+      <entry key="S60" value="16.635738995073922" />
+      <entry key="M2" value="28.516767613222353" />
+      <entry key="M5" value="42.507567053115736" />
+      <entry key="M10" value="61.323939727208206" />
+      <entry key="M15" value="84.56347600848243" />
+      <entry key="M30" value="153.54835077607643" />
+      <entry key="H1" value="249.0968483135689" />
+      <entry key="H2" value="341.39144179057644" />
+      <entry key="H4" value="408.88015900862547" />
+      <entry key="D1" value="481.3182304047805" />
+      <entry key="W1" value="495.56704620888445" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9594489948836575" />
+      <entry key="MS500" value="1.2520033576648646" />
+      <entry key="S2" value="2.182691034500444" />
+      <entry key="S5" value="2.6211517814203273" />
+      <entry key="S10" value="2.9399825798279613" />
+      <entry key="S30" value="7.409793979862836" />
+      <entry key="S60" value="16.6345883969888" />
+      <entry key="M2" value="28.515801407025677" />
+      <entry key="M5" value="42.506761057320894" />
+      <entry key="M10" value="61.322515853613716" />
+      <entry key="M15" value="84.56168136418806" />
+      <entry key="M30" value="153.54647718315428" />
+      <entry key="H1" value="249.09540856640277" />
+      <entry key="H2" value="341.39052071087264" />
+      <entry key="H4" value="408.8796316597594" />
+      <entry key="D1" value="481.3181312275199" />
+      <entry key="W1" value="495.56703173245" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MorgGel42DfaKmL1VdpCjA21mn" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
+    "JavaScript Debug.index.html.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "/Users/coding/Desktop/sprint_project/react/temps_plein/Coup_De_Main_B2",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "ts.external.directory.path": "/Users/coding/Applications/WebStorm.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8a40c732-4bfb-4b92-a005-1b667f88658b" name="Changes" comment="" />
+      <created>1796027872341</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796027872341</updated>
+      <workItem from="1796027873933" duration="1687000" />
+      <workItem from="1796029591557" duration="5840000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName=".env" />
+  </component>
+</project>
