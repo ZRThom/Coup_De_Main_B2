@@ -28,6 +28,7 @@ export default async function DashboardPage({ searchParams }: DashboardPageProps
   const registrationStatus = Array.isArray(registrationParam) ? registrationParam[0] : registrationParam
   const missions = await prisma.mission.findMany({
     include: {
+      owner: { select: { name: true } },
       _count: { select: { registrations: true } },
       registrations: {
         where: { userId: session.user.id },
@@ -64,6 +65,7 @@ export default async function DashboardPage({ searchParams }: DashboardPageProps
                 <li key={mission.id} className="rounded-2xl border border-border bg-surface p-5">
                   <h3 className="text-xl font-bold">{mission.title}</h3>
                   <p className="mt-1 text-foreground/70">{mission.location}</p>
+                  <p className="mt-1 text-sm text-foreground/70">Hôte : {mission.owner.name}</p>
                   {mission.description && <p className="mt-3 whitespace-pre-wrap">{mission.description}</p>}
                   <p className="mt-3">Du {mission.startAt.toLocaleString('fr-FR')}</p>
                   <p>Au {mission.endAt.toLocaleString('fr-FR')}</p>

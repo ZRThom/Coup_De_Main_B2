@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8a40c732-4bfb-4b92-a005-1b667f88658b" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="8a40c732-4bfb-4b92-a005-1b667f88658b" name="Changes" comment="add inscription feat for mission">
       <change beforePath="$PROJECT_DIR$/app/dashboard/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/dashboard/page.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/prisma/schema.prisma" beforeDir="false" afterPath="$PROJECT_DIR$/prisma/schema.prisma" afterDir="false" />
     </list>
@@ -19,23 +18,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0379279834619521" />
-      <entry key="MS500" value="1.7847414869596445" />
-      <entry key="S2" value="3.485365261818019" />
-      <entry key="S5" value="6.271198460643091" />
-      <entry key="S10" value="11.386478383496843" />
-      <entry key="S30" value="27.385175390552572" />
-      <entry key="S60" value="38.5430365258861" />
-      <entry key="M2" value="46.867881149978984" />
-      <entry key="M5" value="53.14665185511918" />
-      <entry key="M10" value="55.501445274358375" />
-      <entry key="M15" value="56.37476577585098" />
-      <entry key="M30" value="61.183955882408306" />
-      <entry key="H1" value="98.1589440641568" />
-      <entry key="H2" value="196.4722186538894" />
-      <entry key="H4" value="320.2824718867936" />
-      <entry key="D1" value="510.218440097438" />
-      <entry key="W1" value="555.0834027810481" />
+      <entry key="MS100" value="1.0001726337893198" />
+      <entry key="MS500" value="1.1953030029895926" />
+      <entry key="S2" value="2.9447469673087356" />
+      <entry key="S5" value="6.830475049314327" />
+      <entry key="S10" value="12.781357811222898" />
+      <entry key="S30" value="28.28531921973481" />
+      <entry key="S60" value="40.462276822069214" />
+      <entry key="M2" value="54.48858757323132" />
+      <entry key="M5" value="80.01410009191557" />
+      <entry key="M10" value="100.33334198113172" />
+      <entry key="M15" value="110.04203525060196" />
+      <entry key="M30" value="124.98917338518676" />
+      <entry key="H1" value="165.0083540959379" />
+      <entry key="H2" value="263.68013614811923" />
+      <entry key="H4" value="389.5762792969687" />
+      <entry key="D1" value="585.9137490282533" />
+      <entry key="W1" value="632.7252161696894" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -57,23 +56,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9892739994848707" />
-      <entry key="MS500" value="1.7695590933483079" />
-      <entry key="S2" value="3.4783743114846084" />
-      <entry key="S5" value="6.26635931291964" />
-      <entry key="S10" value="11.382202138420377" />
-      <entry key="S30" value="27.381710956530945" />
-      <entry key="S60" value="38.54055943909183" />
-      <entry key="M2" value="46.86635922301654" />
-      <entry key="M5" value="53.14595665696298" />
-      <entry key="M10" value="55.50108136397747" />
-      <entry key="M15" value="56.374518240111584" />
-      <entry key="M30" value="61.183782956458906" />
-      <entry key="H1" value="98.15865045830338" />
-      <entry key="H2" value="196.4718173108295" />
-      <entry key="H4" value="320.28212089570843" />
-      <entry key="D1" value="510.2183450078346" />
-      <entry key="W1" value="555.0833879936314" />
+      <entry key="MS100" value="0.9661030821735423" />
+      <entry key="MS500" value="1.1870411846113742" />
+      <entry key="S2" value="2.9396249030472" />
+      <entry key="S5" value="6.825758669324433" />
+      <entry key="S10" value="12.77693720086875" />
+      <entry key="S30" value="28.28196945833477" />
+      <entry key="S60" value="40.45983347007069" />
+      <entry key="M2" value="54.48691811441955" />
+      <entry key="M5" value="80.0131020944802" />
+      <entry key="M10" value="100.3327104340658" />
+      <entry key="M15" value="110.04157127920786" />
+      <entry key="M30" value="124.98887750673931" />
+      <entry key="H1" value="165.00801073058557" />
+      <entry key="H2" value="263.679715549205" />
+      <entry key="H4" value="389.57591741227077" />
+      <entry key="D1" value="585.9136509991224" />
+      <entry key="W1" value="632.7252009114536" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -121,6 +120,15 @@
       <workItem from="1796027873933" duration="1687000" />
       <workItem from="1796029591557" duration="5840000" />
     </task>
+    <task id="LOCAL-00001" summary="add inscription feat for mission">
+      <option name="closed" value="true" />
+      <created>1796048704643</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796048704644</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -128,5 +136,9 @@
   </component>
   <component name="UnknownFeatures">
     <option featureType="com.intellij.fileTypeFactory" implementationName=".env" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="add inscription feat for mission" />
+    <option name="LAST_COMMIT_MESSAGE" value="add inscription feat for mission" />
   </component>
 </project>
